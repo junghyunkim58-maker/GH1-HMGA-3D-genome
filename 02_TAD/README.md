@@ -13,3 +13,6 @@ Requirements: HiCExplorer, BEDTools, UCSC bigWigToBedGraph, deepTools, Python 3,
 Expected consensus line counts (WT/honQ): all 5192/5695; H3K27me3 3149/3446; H3K4me3 4021/4424; H3K9me2 2272/2439.
 
 Draft for review: scripts have not been rerun on the original datasets. Final common/shifted boundary selection, boundary-strength and intra-TAD contact quantification scripts remain to be verified against original final analysis files; they are not supplied here. This folder is not yet a complete reproduction of Fig. 3.
+
+## Additional source-audited material
+Figure 3: separation profiles use the recorded ±10 kb, 250 bp settings. Supply final common/shifted BEDs explicitly: logs include 10 kb shifted sets while manuscript specifies >5 kb. Final set selection and intra-TAD interaction code remain unverified.

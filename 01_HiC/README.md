@@ -1,6 +1,6 @@
 # Hi-C matrix analysis
 
-C1 and C2 are Col-0 biological replicates; Q1 and Q2 are honQ quadruple mutant biological replicates. The reference genome is TAIR10 and the restriction enzyme is DpnII.
+C1 and C2 are Col-0 biological replicates; Q1 and Q2 are honQ (GH1-HMGA quadruple mutant) biological replicates. The reference genome is TAIR10 and the restriction enzyme is DpnII.
 
 Requirements: Bash and HiCExplorer (hicConvertFormat, hicCorrectMatrix, hicTransform, hicCorrelate, hicSumMatrices, hicCompareMatrices, hicPlotMatrix). HiC-Pro 3.0.0 raw matrix outputs are required as input. This directory begins at the raw matrix stage; it does not include the upstream HiC-Pro configuration or alignment commands.
 

@@ -10,4 +10,7 @@ Run shell scripts with Bash and R scripts with Rscript from the same analysis wo
 
 ## Validation and outstanding inputs
 
-These scripts were consolidated from the original loop analysis notes and revision plotting code. They have not been rerun on the sequencing data. The original promoter BED is required; its exact generation must be verified. The final GENOVA APA script, loop span plotting inputs, KEGG enrichment and network visualization are not included in this draft. The historical span extraction commands skipped the first row of already headerless files; the final input provenance needs confirmation before packaging that analysis. Software versions remain to be confirmed.
+These scripts were consolidated from the original loop analysis notes and revision plotting code. They have not been rerun on the sequencing data. The original promoter BED is required; its exact generation must be verified. Loop span plotting inputs, KEGG enrichment and network visualization are not included in this draft. The historical span extraction commands skipped the first row of already headerless files; the final input provenance needs confirmation before packaging that analysis. Software versions remain to be confirmed.
+
+## Additional source-audited material
+Figure 2B: 06_loop_DEG_statistics.R preserves recorded summary counts and Fisher tests; it does not regenerate counts from raw overlaps. GENOVA APA: executable source-derived script added as 08_GENOVA_APA.R; see 07_APA_method.md for inputs and limitations. Exact final panel assignment and KEGG remain unverified.
